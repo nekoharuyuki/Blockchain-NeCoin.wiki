@@ -86,6 +86,10 @@ Ganache と連携するために truffle-config.js または truffle.js を以�
 
 .exit をタイプするか Ctrl + C を2回押せばコンソールから抜けられます。
 
+
+***
+
+
 参考サイト
 
 https://tech.drecom.co.jp/go_to_the_dapps_world/
