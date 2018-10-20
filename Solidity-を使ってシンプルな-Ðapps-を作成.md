@@ -46,10 +46,12 @@ EVM Code をデプロイする。
 まずは適当な場所でプロジェクトデータを作成しましょう。
 以下の例では、自身のホームディレクトリ以下にプロジェクトを作成しています。
 
-`> cd ~`  
-`> mkdir hello_world_solidity`  
-`> cd hello_world_solidity`  
-`> truffle init`  
+```
+> cd ~  
+> mkdir hello_world_solidity  
+> cd hello_world_solidity  
+> truffle init  
+```
 
 こんなツリーが出来上がります。
 
@@ -69,20 +71,24 @@ truffle-config.js および truffle.js は設定ファイルです。詳細は�
 設定ファイルは2つありますが、両方とも同じ設定ファイルであるため片方は削除しても構いません。
 Ganache と連携するために truffle-config.js または truffle.js を以下のように編集します。
 
-`module.exports = {   
+```
+module.exports = {   
    networks: { 
        development: {
        host: "localhost",
        port: 7545,
        network_id: "*"
    }
-}};`
+}};
+```
 
 ネットワーク名は自由にできますが Truffle のデフォルトネットワーク名 development にしておくとコマンドを短縮できるので便利です。
 コンソールへ接続して確認します。
 
-`> truffle console`  
-`truffle(development)>`
+```
+> truffle console  
+truffle(development)>
+```
 
 .exit をタイプするか Ctrl + C を2回押せばコンソールから抜けられます。
 
