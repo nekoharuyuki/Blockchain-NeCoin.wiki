@@ -91,14 +91,3 @@ truffle(development)>
 ```
 
 .exit をタイプするか Ctrl + C を2回押せばコンソールから抜けられます。
-
-
-***
-
-
-参考サイト
-
-https://tech.drecom.co.jp/go_to_the_dapps_world/
-
-
-https://zoom-blc.com/how-to-create-first-dapp
